@@ -1,0 +1,282 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "PhD Candidate · Earth Scientist · Research Software Developer\nI am a PhD candidate at the University of Alberta’s Volcanic Ash Research Group (VARG), where I develop computational methods—including machine learning and data science—to solve challenging problems in tephrochronology, palaeoenvironments, and the broader Earth sciences.\nMy doctoral research focuses on advancing tephra correlation through AI/ML approaches and building research software tools that bring modern data science to traditional geoscience workflows."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Home",
+    "section": "Research Interests",
+    "text": "Research Interests\n\n\n🌋 Tephrochronology\nDeveloping robust methods for correlating volcanic ash deposits across continents using glass geochemistry\n\n\n💻 Machine Learning\nApplying dimensionality reduction, clustering, and classification to geochemical fingerprinting problems\n\n\n🛠️ Research Software\nBuilding tools that make advanced analyses accessible to the broader research community\n\n\n🌍 Palaeoenvironments\nUsing multi-proxy records to understand past environmental and climate change"
+  },
+  {
+    "objectID": "index.html#explore-this-site",
+    "href": "index.html#explore-this-site",
+    "title": "Home",
+    "section": "Explore This Site",
+    "text": "Explore This Site\n\n\nResearch →\nCurrent projects and research directions\n\n\nPublications →\n12 peer-reviewed papers and presentations\n\n\nTools →\nVARG-Tools and interactive applications\n\n\nCV →\nAcademic background and qualifications\n\n\n\nI’m currently seeking postdoctoral opportunities that combine my expertise in computational geosciences with collaborative, interdisciplinary research environments.\nGet in touch →"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research develops computational methods—including machine learning, statistical modeling, and data science—to advance how we interpret complex environmental and geochemical datasets. While grounded in tephrochronology and volcanic ash studies, these approaches are broadly applicable to palaeoenvironmental reconstruction, geochronology, and interdisciplinary Earth science questions. I combine methodological innovation with applied questions about past environments, volcanism, and climate.\n\n\n\nMy doctoral work at the University of Alberta centers on two interconnected themes:\n\nAdvancing tephra correlation through AI/ML — developing robust, reproducible methods for fingerprinting volcanic glass geochemistry\nBuilding accessible research tools — creating software (VARG-Tools) that makes advanced analyses available to the broader community\n\n\n\n\n\n\n\nStatus: Initial manuscript published, additional papers in preparation\nDeveloping machine learning approaches for tephra geochemical fingerprinting and correlation. This includes dimensionality reduction methods (particularly UMAP, now integrated into VARG-Tools) for visualizing complex geochemical datasets and exploring novel applications for statistically separating eruptions previously considered “undifferentiable.”\nKey publication: Bolton M, Jensen B, Wallace K, et al. (2020). Machine learning classifiers for attributing tephra to source volcanoes: An evaluation of methods for Alaska tephras. Journal of Quaternary Science, 35(1-2), 81-92.\n\n\n\n\nStatus: Fieldwork completed (2019), geochemical analysis and manuscripts underway\nComprehensive characterization of the White River Ash deposits in Yukon and Alaska, with over 100 samples collected to constrain deposit age, geochemistry, and thickness. Ongoing research focuses on geochemical characterization of the White River North lobe, particularly understanding geographic variations in glass composition related to dispersal and magmatic conditions. Applying volume estimation and age modeling methods developed during my PhD to better constrain eruption properties.\nKey publication: Mackay H, Plunkett G, Jensen B, et al. (2022). The 852/3 CE Mount Churchill eruption: examining the potential climatic and societal impacts and the timing of the Medieval Climate Anomaly in the North Atlantic Region. Climate of the Past, 18, 1475–1508.\n\n\n\n\nStatus: Data synthesis and analysis underway\nInvestigating the frequency of explosive, tephra-producing eruptions over the Holocene around Anchorage and the Kenai Peninsula. This work produces a queryable dataset for understanding what drives eruption timing. Recent research has highlighted the plausibility of “glacial pumping” of a magma-charged lithosphere—raising the question of whether glacial isostatic adjustment (GIA) continues to influence eruption rates long after major ice masses have retreated. Next steps involve testing this hypothesis against the eruption record.\n\n\n\n\nStatus: Paper in preparation\nCombining geochemical correlation with Bayesian age modeling to build unified tephra-based chronologies. This work synthesizes methods developed across my PhD—leveraging AI/ML correlation with probabilistic age models to construct regional tephrochronological frameworks that integrate multiple lines of evidence.\n\n\n\n\n\nResearch directions I’m developing for postdoctoral and independent work:\n\n\nStatus: Data collection and modeling underway\nBuilding improved age estimates for major tephra marker beds in Canada using radiocarbon wiggle-matching of eruption-killed trees combined with multi-site age modeling. Initial focus on the Bridge River tephra, where existing age estimates haven’t been substantially refined since Clague (1995). Careful selection and dating of trees killed by volcanic events, combined with integration of radiocarbon data from multiple sites, can significantly improve chronological precision for these important markers.\n\n\n\n\nStatus: Early development\nCreating a user-friendly interface for building complex Bayesian age models (e.g., OxCal P_Sequences) for tephra chronologies. The concept addresses the challenge of managing tephras across multiple sites—where no single site contains a complete regional record—while leveraging stratigraphic constraints (superposition, sedimentation rates) and chronological data (radiocarbon, OSL, zircon dates). Features would include intuitive data input, drag-and-drop site management, and live model visualization. Initial application targets improved age estimates for Pleistocene-aged tephras across Alaska and Yukon.\n\n\n\n\nStatus: Planned\nApplying VARG-Tools to correlate tephra records from extensive marine cores throughout the Pacific Rim. Marine archives offer long, continuous records with chronological control from paleomag, orbital tuning, and biostratigraphy, but correlation among records remains challenging. This project would unite disparate records using tephra fingerprinting while also providing improved ages for previously hard-to-date tephra beds. Initial work focuses on building a South-Central Alaska Holocene chronology (Anchorage and Kenai Peninsula region); the broader scope extends to deep-time records across the Ring of Fire.\n\n\n\n\n\n\n\nUsing volcanic ash deposits as chronological markers and environmental indicators across geological and archaeological time scales. Key focus on Alaska and northwestern North America.\n\n\n\nReconstructing past environmental conditions and ecosystem dynamics through multi-proxy approaches including macrofossil analysis, sedimentology, and quantitative climate reconstruction.\n\n\n\nDeveloping and applying computational methods—classification, anomaly detection, dimensionality reduction—to geoscience datasets. Emphasis on interpretable and reproducible approaches.\n\n\n\nBuilding accessible tools that bring advanced analyses to the broader research community. Commitment to open science practices and reproducible workflows.\n\n\n\n\n\nI work closely with researchers at:\n\nVolcanic Ash Research Group (VARG), University of Alberta\nVarious institutions across North America and Europe\n\nInterested in collaboration? Get in touch."
+  },
+  {
+    "objectID": "research.html#phd-research-focus",
+    "href": "research.html#phd-research-focus",
+    "title": "Research",
+    "section": "",
+    "text": "My doctoral work at the University of Alberta centers on two interconnected themes:\n\nAdvancing tephra correlation through AI/ML — developing robust, reproducible methods for fingerprinting volcanic glass geochemistry\nBuilding accessible research tools — creating software (VARG-Tools) that makes advanced analyses available to the broader community"
+  },
+  {
+    "objectID": "research.html#current-projects",
+    "href": "research.html#current-projects",
+    "title": "Research",
+    "section": "",
+    "text": "Status: Initial manuscript published, additional papers in preparation\nDeveloping machine learning approaches for tephra geochemical fingerprinting and correlation. This includes dimensionality reduction methods (particularly UMAP, now integrated into VARG-Tools) for visualizing complex geochemical datasets and exploring novel applications for statistically separating eruptions previously considered “undifferentiable.”\nKey publication: Bolton M, Jensen B, Wallace K, et al. (2020). Machine learning classifiers for attributing tephra to source volcanoes: An evaluation of methods for Alaska tephras. Journal of Quaternary Science, 35(1-2), 81-92.\n\n\n\n\nStatus: Fieldwork completed (2019), geochemical analysis and manuscripts underway\nComprehensive characterization of the White River Ash deposits in Yukon and Alaska, with over 100 samples collected to constrain deposit age, geochemistry, and thickness. Ongoing research focuses on geochemical characterization of the White River North lobe, particularly understanding geographic variations in glass composition related to dispersal and magmatic conditions. Applying volume estimation and age modeling methods developed during my PhD to better constrain eruption properties.\nKey publication: Mackay H, Plunkett G, Jensen B, et al. (2022). The 852/3 CE Mount Churchill eruption: examining the potential climatic and societal impacts and the timing of the Medieval Climate Anomaly in the North Atlantic Region. Climate of the Past, 18, 1475–1508.\n\n\n\n\nStatus: Data synthesis and analysis underway\nInvestigating the frequency of explosive, tephra-producing eruptions over the Holocene around Anchorage and the Kenai Peninsula. This work produces a queryable dataset for understanding what drives eruption timing. Recent research has highlighted the plausibility of “glacial pumping” of a magma-charged lithosphere—raising the question of whether glacial isostatic adjustment (GIA) continues to influence eruption rates long after major ice masses have retreated. Next steps involve testing this hypothesis against the eruption record.\n\n\n\n\nStatus: Paper in preparation\nCombining geochemical correlation with Bayesian age modeling to build unified tephra-based chronologies. This work synthesizes methods developed across my PhD—leveraging AI/ML correlation with probabilistic age models to construct regional tephrochronological frameworks that integrate multiple lines of evidence."
+  },
+  {
+    "objectID": "research.html#future-directions",
+    "href": "research.html#future-directions",
+    "title": "Research",
+    "section": "",
+    "text": "Research directions I’m developing for postdoctoral and independent work:\n\n\nStatus: Data collection and modeling underway\nBuilding improved age estimates for major tephra marker beds in Canada using radiocarbon wiggle-matching of eruption-killed trees combined with multi-site age modeling. Initial focus on the Bridge River tephra, where existing age estimates haven’t been substantially refined since Clague (1995). Careful selection and dating of trees killed by volcanic events, combined with integration of radiocarbon data from multiple sites, can significantly improve chronological precision for these important markers.\n\n\n\n\nStatus: Early development\nCreating a user-friendly interface for building complex Bayesian age models (e.g., OxCal P_Sequences) for tephra chronologies. The concept addresses the challenge of managing tephras across multiple sites—where no single site contains a complete regional record—while leveraging stratigraphic constraints (superposition, sedimentation rates) and chronological data (radiocarbon, OSL, zircon dates). Features would include intuitive data input, drag-and-drop site management, and live model visualization. Initial application targets improved age estimates for Pleistocene-aged tephras across Alaska and Yukon.\n\n\n\n\nStatus: Planned\nApplying VARG-Tools to correlate tephra records from extensive marine cores throughout the Pacific Rim. Marine archives offer long, continuous records with chronological control from paleomag, orbital tuning, and biostratigraphy, but correlation among records remains challenging. This project would unite disparate records using tephra fingerprinting while also providing improved ages for previously hard-to-date tephra beds. Initial work focuses on building a South-Central Alaska Holocene chronology (Anchorage and Kenai Peninsula region); the broader scope extends to deep-time records across the Ring of Fire."
+  },
+  {
+    "objectID": "research.html#research-themes",
+    "href": "research.html#research-themes",
+    "title": "Research",
+    "section": "",
+    "text": "Using volcanic ash deposits as chronological markers and environmental indicators across geological and archaeological time scales. Key focus on Alaska and northwestern North America.\n\n\n\nReconstructing past environmental conditions and ecosystem dynamics through multi-proxy approaches including macrofossil analysis, sedimentology, and quantitative climate reconstruction.\n\n\n\nDeveloping and applying computational methods—classification, anomaly detection, dimensionality reduction—to geoscience datasets. Emphasis on interpretable and reproducible approaches.\n\n\n\nBuilding accessible tools that bring advanced analyses to the broader research community. Commitment to open science practices and reproducible workflows."
+  },
+  {
+    "objectID": "research.html#collaborations",
+    "href": "research.html#collaborations",
+    "title": "Research",
+    "section": "",
+    "text": "I work closely with researchers at:\n\nVolcanic Ash Research Group (VARG), University of Alberta\nVarious institutions across North America and Europe\n\nInterested in collaboration? Get in touch."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "A collection of my research contributions, arranged by format. For the most up-to-date list, see my Google Scholar, ResearchGate, and ORCID profiles.\n\n\n\n\nMarshall LP, Kaufman DS, Bigelow NH, Bolton MSM, Cohen EC, et al. (2025). A 15,800 year record of productivity, carbon accumulation and environmental change at Eight Mile Lake and its catchment, central Alaska. Arctic, Antarctic, and Alpine Research, 57(1), 2523083.\nNorris SL, Gosse JC, Millan R, Mouginot J, Rabatel A, Morlighem M, et al. (2025). Drivers of global glacial erosion rates. Nature Geoscience, 18(8), 732-739.\nMonteath AJ, Jensen BJL, Davies LJ, Bolton MSM, Hughes PDM, et al. (2025). Increasing tephra deposition in northeastern North America points to atmospheric circulation changes at the Early Mid Holocene transition. Journal of Geophysical Research: Atmospheres, 130(1), e2024JD042135.\nDavies SM, Albert PG, Bourne AJ, Owen S, Svensson A, Bolton MSM, et al. (2024). Exploiting the Greenland volcanic ash repository to date caldera-forming eruptions and widespread isochrons during the Holocene. Quaternary Science Reviews, 334, 108707.\nMonteath AJ, Bolton MSM, Harvey J, Seidenkrantz MS, Pearce C, et al. (2023). Ultra-distal tephra deposits and Bayesian modelling constrain a variable marine radiocarbon offset in Placentia Bay, Newfoundland. Geochronology, 5(1), 229-240.\nReyes AV, Jensen BJL, Woudstra SH, Bolton MSM, Buryak SD, Cook MS, et al. (2023). Detrital glass in a Bering Sea sediment core yields a ca. 160 ka Marine Isotope Stage 6 age for Old Crow tephra. Geology, 51(1), 106-110.\nMackay H, Plunkett G, Jensen B, et al. (2022). The 852/3 CE Mount Churchill eruption: examining the potential climatic and societal impacts and the timing of the Medieval Climate Anomaly in the North Atlantic Region. Climate of the Past, 18, 1475–1508. DOI\nCutler N, Streeter R, Engwell S, Bolton M, Jensen B, Dugmore A. (2020). How does tephra deposit thickness change over time? A calibration exercise based on the 1980 Mount St Helens tephra deposit. Journal of Volcanology and Geothermal Research, 399, 106883.\nFoo ZH, Jensen B, Bolton M. (2020). Glass geochemical compositions from widespread tephras erupted over the last 200 years from Mount St. Helens. Journal of Quaternary Science, 35(1-2), 102-113.\nBolton M, Jensen B, Wallace K, Praet N, Fortin D, Kaufman D, De Batist M. (2020). Machine learning classifiers for attributing tephra to source volcanoes: An evaluation of methods for Alaska tephras. Journal of Quaternary Science, 35(1-2), 81-92.\nBolton M, Beaudoin A. (2017). Climate reconstructions based on postglacial macrofossil assemblages from four river systems in southwestern Alberta. Canadian Water Resources Journal, 42(3), 289-305.\nAllan T, Bolton M. (2017). Identification of macrofossils within stone tools: A possibility for tracing the source of artifacts? COMPASS, 1(1), 1-12.\n\n\n\n\n\n\nBolton M. (2021). Computational approaches to tephra geochemical correlation and deposit volume estimation. MSc Thesis, University of Alberta. 268 pp.\nBolton M. (2013). Examination of hydric soil and surface water interactivity at Oxford Brook, Miramichi, New Brunswick. Thesis, New Brunswick Community Colleges. 62 pp.\n\n\n\n\n\n\nSenilov N, Bolton M, Huscroft CA, Krezoski GM, Norris SL. (2025). Refining Late Pleistocene tephrostratigraphy in South-Central British Columbia with evidence of Mount St. Helens Set C correlations. University of Victoria.\nBolton M, Beaudoin A. (2017). Recognizing common macrofossils: a pictorial guide to recurrent seeds and shells from southern Albertan alluvial deposits. Archaeological Survey of Alberta Occasional Paper No. 36, 156-168.\nBolton M, Beaudoin A. (2016). Reconstructing the Highwood River’s Holocene palaeoecology: Assessment of organic-rich alluvial samples collected following the 2013 flood event. Archaeological Survey of Alberta Occasional Paper No. 36, 161-168.\n\n\n\n\n\n\n\n\nBolton M. (2020). Measuring volume: sizing up volcanic eruptions. ATLAS Talk Series, University of Alberta.\n\n\n\n\n\nJensen BJL, Monteath A, Davies LJ, Bolton M, Hughes PDM, Mackay H, et al. (2024). Using Volcanic Ash to Trace Atmospheric Circulation Changes at the Early-Mid Holocene Transition. AGU Fall Meeting 2024, PP32B-06.\nReyes AV, Jensen BJL, Woudstra S, Bolton M, Buryak S, Cook MS, et al. (2023). Resolving a Middle-MIS 6 Age (160 ka) for Old Crow Tephra from Detrital Glass in a Bering Sea Sediment Core. AGU Fall Meeting 2023, PP51A-03.\nLarsson S, Bolton M. (2023). Tephra compositional data: are we doing it right? EGU General Assembly 2023, EGU-1396. [Poster]\nBolton M, Broadman E, Jensen B, et al. (2021). Holocene volcanism trends from south-central Alaska tephra records: exploring linkages to climate. AGU Fall Meeting 2021, V52A-03.\nMonteath A, Jensen B, Davies L, et al. (2021). Temporal patterns in the tephrostratigraphic framework of Eastern North America: What caused the Late-glacial/Early Holocene Quiescence? GSA Connects 2021, Portland, Oregon.\nReyes A, Andersen B, Bolton M, et al. (2020). Prospects, pitfalls, and pratfalls of high latitude palaeoenvironmental reconstruction from the post-eruptive sedimentary fill of kimberlite pipes in Northern Canada. GSA Connects 2020, Montreal, Quebec.\nJensen B, Polard-Yopek N, McGee T, Bolton M. (2019). Memories of Ash: The May 18th 1980 Mount St. Helens Eruption North of the Border. AGU Fall Meeting 2019, V23I-0301.\nBolton M, Jensen B, Wallace K, et al. (2019). Quantitative geochemical fingerprinting: Machine learning to trace tephra to source. INQUA 2019, Dublin, Ireland. [Poster]\nBolton M, Beaudoin A. (2018). Riparian macrofossil record as a means to quantitatively reconstruct regional Holocene climate trends. University of Alberta’s Palaeontological Society’s 7th Biennial Symposium. [Poster]\nBolton M, Beaudoin A. (2018). Identification of late Quaternary macrofossils and recent applications in southwestern Alberta. Alberta Palaeontological Society Twenty-second Annual Symposium. [Poster]\nBeaudoin A, Bolton M. (2017). After the flood: Analysis of organic rich sediments exposed by the 2013 floods along rivers in southwest Alberta. GAC-MAC 2017, Kingston, Ontario. [Poster]\nGilliland K, Bolton M, Beaudoin A. (2017). Rescuing the Ranch: Geoarchaeology and Historic Resources Impact Mitigation at the FM Ranch Campsite (EfPk-1) in Southern Alberta, Canada. Developing International Geoarchaeology (DIG) 2017, Newcastle, United Kingdom.\nBarron-Ortiz C, Jass C, Bolton M. (2017). Patterns of extripation prior to the last glacial maximum in Alberta, Canada. Society of Vertebrate Paleontology (SVP) 2017, Calgary, Alberta. [Poster]\n\n\n\n\n\n\nFor citation counts and metrics, please visit Google Scholar."
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-articles",
+    "href": "publications.html#peer-reviewed-articles",
+    "title": "Publications",
+    "section": "",
+    "text": "Marshall LP, Kaufman DS, Bigelow NH, Bolton MSM, Cohen EC, et al. (2025). A 15,800 year record of productivity, carbon accumulation and environmental change at Eight Mile Lake and its catchment, central Alaska. Arctic, Antarctic, and Alpine Research, 57(1), 2523083.\nNorris SL, Gosse JC, Millan R, Mouginot J, Rabatel A, Morlighem M, et al. (2025). Drivers of global glacial erosion rates. Nature Geoscience, 18(8), 732-739.\nMonteath AJ, Jensen BJL, Davies LJ, Bolton MSM, Hughes PDM, et al. (2025). Increasing tephra deposition in northeastern North America points to atmospheric circulation changes at the Early Mid Holocene transition. Journal of Geophysical Research: Atmospheres, 130(1), e2024JD042135.\nDavies SM, Albert PG, Bourne AJ, Owen S, Svensson A, Bolton MSM, et al. (2024). Exploiting the Greenland volcanic ash repository to date caldera-forming eruptions and widespread isochrons during the Holocene. Quaternary Science Reviews, 334, 108707.\nMonteath AJ, Bolton MSM, Harvey J, Seidenkrantz MS, Pearce C, et al. (2023). Ultra-distal tephra deposits and Bayesian modelling constrain a variable marine radiocarbon offset in Placentia Bay, Newfoundland. Geochronology, 5(1), 229-240.\nReyes AV, Jensen BJL, Woudstra SH, Bolton MSM, Buryak SD, Cook MS, et al. (2023). Detrital glass in a Bering Sea sediment core yields a ca. 160 ka Marine Isotope Stage 6 age for Old Crow tephra. Geology, 51(1), 106-110.\nMackay H, Plunkett G, Jensen B, et al. (2022). The 852/3 CE Mount Churchill eruption: examining the potential climatic and societal impacts and the timing of the Medieval Climate Anomaly in the North Atlantic Region. Climate of the Past, 18, 1475–1508. DOI\nCutler N, Streeter R, Engwell S, Bolton M, Jensen B, Dugmore A. (2020). How does tephra deposit thickness change over time? A calibration exercise based on the 1980 Mount St Helens tephra deposit. Journal of Volcanology and Geothermal Research, 399, 106883.\nFoo ZH, Jensen B, Bolton M. (2020). Glass geochemical compositions from widespread tephras erupted over the last 200 years from Mount St. Helens. Journal of Quaternary Science, 35(1-2), 102-113.\nBolton M, Jensen B, Wallace K, Praet N, Fortin D, Kaufman D, De Batist M. (2020). Machine learning classifiers for attributing tephra to source volcanoes: An evaluation of methods for Alaska tephras. Journal of Quaternary Science, 35(1-2), 81-92.\nBolton M, Beaudoin A. (2017). Climate reconstructions based on postglacial macrofossil assemblages from four river systems in southwestern Alberta. Canadian Water Resources Journal, 42(3), 289-305.\nAllan T, Bolton M. (2017). Identification of macrofossils within stone tools: A possibility for tracing the source of artifacts? COMPASS, 1(1), 1-12."
+  },
+  {
+    "objectID": "publications.html#theses",
+    "href": "publications.html#theses",
+    "title": "Publications",
+    "section": "",
+    "text": "Bolton M. (2021). Computational approaches to tephra geochemical correlation and deposit volume estimation. MSc Thesis, University of Alberta. 268 pp.\nBolton M. (2013). Examination of hydric soil and surface water interactivity at Oxford Brook, Miramichi, New Brunswick. Thesis, New Brunswick Community Colleges. 62 pp."
+  },
+  {
+    "objectID": "publications.html#other-contributions",
+    "href": "publications.html#other-contributions",
+    "title": "Publications",
+    "section": "",
+    "text": "Senilov N, Bolton M, Huscroft CA, Krezoski GM, Norris SL. (2025). Refining Late Pleistocene tephrostratigraphy in South-Central British Columbia with evidence of Mount St. Helens Set C correlations. University of Victoria.\nBolton M, Beaudoin A. (2017). Recognizing common macrofossils: a pictorial guide to recurrent seeds and shells from southern Albertan alluvial deposits. Archaeological Survey of Alberta Occasional Paper No. 36, 156-168.\nBolton M, Beaudoin A. (2016). Reconstructing the Highwood River’s Holocene palaeoecology: Assessment of organic-rich alluvial samples collected following the 2013 flood event. Archaeological Survey of Alberta Occasional Paper No. 36, 161-168."
+  },
+  {
+    "objectID": "publications.html#presentations",
+    "href": "publications.html#presentations",
+    "title": "Publications",
+    "section": "",
+    "text": "Bolton M. (2020). Measuring volume: sizing up volcanic eruptions. ATLAS Talk Series, University of Alberta.\n\n\n\n\n\nJensen BJL, Monteath A, Davies LJ, Bolton M, Hughes PDM, Mackay H, et al. (2024). Using Volcanic Ash to Trace Atmospheric Circulation Changes at the Early-Mid Holocene Transition. AGU Fall Meeting 2024, PP32B-06.\nReyes AV, Jensen BJL, Woudstra S, Bolton M, Buryak S, Cook MS, et al. (2023). Resolving a Middle-MIS 6 Age (160 ka) for Old Crow Tephra from Detrital Glass in a Bering Sea Sediment Core. AGU Fall Meeting 2023, PP51A-03.\nLarsson S, Bolton M. (2023). Tephra compositional data: are we doing it right? EGU General Assembly 2023, EGU-1396. [Poster]\nBolton M, Broadman E, Jensen B, et al. (2021). Holocene volcanism trends from south-central Alaska tephra records: exploring linkages to climate. AGU Fall Meeting 2021, V52A-03.\nMonteath A, Jensen B, Davies L, et al. (2021). Temporal patterns in the tephrostratigraphic framework of Eastern North America: What caused the Late-glacial/Early Holocene Quiescence? GSA Connects 2021, Portland, Oregon.\nReyes A, Andersen B, Bolton M, et al. (2020). Prospects, pitfalls, and pratfalls of high latitude palaeoenvironmental reconstruction from the post-eruptive sedimentary fill of kimberlite pipes in Northern Canada. GSA Connects 2020, Montreal, Quebec.\nJensen B, Polard-Yopek N, McGee T, Bolton M. (2019). Memories of Ash: The May 18th 1980 Mount St. Helens Eruption North of the Border. AGU Fall Meeting 2019, V23I-0301.\nBolton M, Jensen B, Wallace K, et al. (2019). Quantitative geochemical fingerprinting: Machine learning to trace tephra to source. INQUA 2019, Dublin, Ireland. [Poster]\nBolton M, Beaudoin A. (2018). Riparian macrofossil record as a means to quantitatively reconstruct regional Holocene climate trends. University of Alberta’s Palaeontological Society’s 7th Biennial Symposium. [Poster]\nBolton M, Beaudoin A. (2018). Identification of late Quaternary macrofossils and recent applications in southwestern Alberta. Alberta Palaeontological Society Twenty-second Annual Symposium. [Poster]\nBeaudoin A, Bolton M. (2017). After the flood: Analysis of organic rich sediments exposed by the 2013 floods along rivers in southwest Alberta. GAC-MAC 2017, Kingston, Ontario. [Poster]\nGilliland K, Bolton M, Beaudoin A. (2017). Rescuing the Ranch: Geoarchaeology and Historic Resources Impact Mitigation at the FM Ranch Campsite (EfPk-1) in Southern Alberta, Canada. Developing International Geoarchaeology (DIG) 2017, Newcastle, United Kingdom.\nBarron-Ortiz C, Jass C, Bolton M. (2017). Patterns of extripation prior to the last glacial maximum in Alberta, Canada. Society of Vertebrate Paleontology (SVP) 2017, Calgary, Alberta. [Poster]"
+  },
+  {
+    "objectID": "publications.html#research-metrics",
+    "href": "publications.html#research-metrics",
+    "title": "Publications",
+    "section": "",
+    "text": "For citation counts and metrics, please visit Google Scholar."
+  },
+  {
+    "objectID": "tools.html",
+    "href": "tools.html",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "Research software and web applications for geochemical analysis and age modeling.\n\n\n\n\n\n\n\n\n\nFlagship Application — Currently in Alpha Testing\n\n\n\n\n\n\nVARG-Tools is a comprehensive R Shiny application for geochemical analysis and age modeling, currently in active development (v0.9.6+).\n\n\n\nProcessing: Full Compositional Data Analysis (CoDA) integration, statistical imputation for missing values, and GMM clustering to identify populations\nVisualization: Interactive UMAP projections using the VARG26 reference model, plus a “Variable Pair Finder” for optimal element discrimination\nChronology: Generate clean OxCal code (P_Sequences) from spreadsheets and link independent core models using tie-points (e.g., tephras)\nSave Your State: Save your entire workspace (including trained UMAP embeddings) to a .varg file and resume later\n\nWhile designed with volcanic glass (tephra) in mind, the statistical engine supports general geochemical workflows.\n\n\n\n\n\n\nAlpha Testing\n\n\n\nVARG-Tools is currently in alpha testing. Feedback welcome via email.\n\n\n\n\n\n\n\nLightweight tools that run entirely in your browser using Shinylive (WebR). No server, no installation, no data leaves your computer.\n\n\nCalculate the volume of water to add or remove to adjust a solution’s density (specific gravity). Useful for laboratory heavy liquid separation procedures.\nFeatures: - Real-time calculation - Visual color-coded results (add/remove/error) - Mathematical formula display - No installation required\nLaunch LST Dilution Calculator →\n\n\n\n\n\n\nVARG-Tools is hosted on shinyapps.io and runs R on a remote server\nBrowser utilities use Shinylive/WebR and run entirely client-side\n\n\n\n\n\nBrowser compatibility: Works best in modern browsers (Chrome, Firefox, Edge, Safari)\nFile size limits: Simplified versions have ~10MB limits for browser memory constraints\nPrivacy: All computations happen locally in your browser\nDesktop versions: Full-featured versions with advanced preprocessing and larger dataset support are available on request\n\n\n\n\n\nIf you use these tools in your research, please cite them:\n\n\n\nBolton, M.S.M. (2025). VARG-Tools: Geochemical Analysis and Age Modeling Application (Version 0.9.6) [Computer software]. Available at: https://varg.shinyapps.io/VARGtools_demo/\n\n@software{bolton2025vargtools,\n  author = {Bolton, Matthew S. M.},\n  title = {{VARG-Tools: Geochemical Analysis and Age Modeling Application}},\n  year = {2025},\n  version = {0.9.6},\n  url = {https://varg.shinyapps.io/VARGtools_demo/},\n  note = {R Shiny application}\n}\n\n\n\n\nBolton, M.S.M. (2025). LST Dilution & Dewatering Calculator (Version 1.0) [Web application]. Available at: https://matthewbolton.github.io/LST-Calculator/\n\n@software{bolton2025lst,\n  author = {Bolton, Matthew S. M.},\n  title = {{LST Dilution \\& Dewatering Calculator}},\n  year = {2025},\n  version = {1.0},\n  url = {https://matthewbolton.github.io/LST-Calculator/},\n  note = {Web application}\n}\n\n\n\n\n\nThese tools are provided under the MIT License. You are free to use, modify, and distribute them with attribution."
+  },
+  {
+    "objectID": "tools.html#varg-tools",
+    "href": "tools.html#varg-tools",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "Flagship Application — Currently in Alpha Testing\n\n\n\n\n\n\nVARG-Tools is a comprehensive R Shiny application for geochemical analysis and age modeling, currently in active development (v0.9.6+).\n\n\n\nProcessing: Full Compositional Data Analysis (CoDA) integration, statistical imputation for missing values, and GMM clustering to identify populations\nVisualization: Interactive UMAP projections using the VARG26 reference model, plus a “Variable Pair Finder” for optimal element discrimination\nChronology: Generate clean OxCal code (P_Sequences) from spreadsheets and link independent core models using tie-points (e.g., tephras)\nSave Your State: Save your entire workspace (including trained UMAP embeddings) to a .varg file and resume later\n\nWhile designed with volcanic glass (tephra) in mind, the statistical engine supports general geochemical workflows.\n\n\n\n\n\n\nAlpha Testing\n\n\n\nVARG-Tools is currently in alpha testing. Feedback welcome via email."
+  },
+  {
+    "objectID": "tools.html#browser-based-utilities",
+    "href": "tools.html#browser-based-utilities",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "Lightweight tools that run entirely in your browser using Shinylive (WebR). No server, no installation, no data leaves your computer.\n\n\nCalculate the volume of water to add or remove to adjust a solution’s density (specific gravity). Useful for laboratory heavy liquid separation procedures.\nFeatures: - Real-time calculation - Visual color-coded results (add/remove/error) - Mathematical formula display - No installation required\nLaunch LST Dilution Calculator →"
+  },
+  {
+    "objectID": "tools.html#about-these-tools",
+    "href": "tools.html#about-these-tools",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "VARG-Tools is hosted on shinyapps.io and runs R on a remote server\nBrowser utilities use Shinylive/WebR and run entirely client-side"
+  },
+  {
+    "objectID": "tools.html#notes-for-users",
+    "href": "tools.html#notes-for-users",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "Browser compatibility: Works best in modern browsers (Chrome, Firefox, Edge, Safari)\nFile size limits: Simplified versions have ~10MB limits for browser memory constraints\nPrivacy: All computations happen locally in your browser\nDesktop versions: Full-featured versions with advanced preprocessing and larger dataset support are available on request"
+  },
+  {
+    "objectID": "tools.html#how-to-cite-these-tools",
+    "href": "tools.html#how-to-cite-these-tools",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "If you use these tools in your research, please cite them:\n\n\n\nBolton, M.S.M. (2025). VARG-Tools: Geochemical Analysis and Age Modeling Application (Version 0.9.6) [Computer software]. Available at: https://varg.shinyapps.io/VARGtools_demo/\n\n@software{bolton2025vargtools,\n  author = {Bolton, Matthew S. M.},\n  title = {{VARG-Tools: Geochemical Analysis and Age Modeling Application}},\n  year = {2025},\n  version = {0.9.6},\n  url = {https://varg.shinyapps.io/VARGtools_demo/},\n  note = {R Shiny application}\n}\n\n\n\n\nBolton, M.S.M. (2025). LST Dilution & Dewatering Calculator (Version 1.0) [Web application]. Available at: https://matthewbolton.github.io/LST-Calculator/\n\n@software{bolton2025lst,\n  author = {Bolton, Matthew S. M.},\n  title = {{LST Dilution \\& Dewatering Calculator}},\n  year = {2025},\n  version = {1.0},\n  url = {https://matthewbolton.github.io/LST-Calculator/},\n  note = {Web application}\n}"
+  },
+  {
+    "objectID": "tools.html#license",
+    "href": "tools.html#license",
+    "title": "Tools & Resources",
+    "section": "",
+    "text": "These tools are provided under the MIT License. You are free to use, modify, and distribute them with attribution."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD Candidate · Earth Scientist · Research Software Developer\nUniversity of Alberta\nVolcanic Ash Research Group (VARG)\nDepartment of Earth and Atmospheric Sciences\nEmail: bolton1@ualberta.ca\nORCID: 0000-0001-8112-3245\n\n\n\n\nTephrochronology — Using volcanic ash deposits as chronological markers\nMachine Learning in Earth Sciences — AI/ML applications for geochemical correlation and classification\nResearch Software Development — Building accessible tools for geoscience workflows\nPalaeoenvironments & Quaternary Science — Reconstructing past environmental conditions\nComputational Methods & Reproducible Research — R, Python, open science practices\n\n\n\n\n\nPhD in Earth and Atmospheric Sciences (in progress)\nUniversity of Alberta, Edmonton, AB, Canada\nExpected completion: 2026\nResearch focus: AI/ML approaches to tephra correlation and research software development\nMSc in Earth and Atmospheric Sciences, 2021\nUniversity of Alberta, Edmonton, AB, Canada\nThesis: Computational approaches to tephra geochemical correlation and deposit volume estimation\nDiploma in Environmental Technology, 2013\nNew Brunswick Community Colleges\nThesis: Examination of hydric soil and surface water interactivity at Oxford Brook, Miramichi, New Brunswick\n\n\n\n\nPhD Candidate — Volcanic Ash Research Group (VARG)\nUniversity of Alberta\n2021 – Present\nDeveloping machine learning methods for tephra correlation and building research software tools (VARG-Tools) in the Jensen Lab. Research includes advancing computational approaches to chronology building and creating accessible tools for the geoscience community.\n\n\n\n\n12 peer-reviewed articles, 2 theses. Full list available on Publications page or Google Scholar.\n\n\n\nMonteath AJ, Jensen BJL, Davies LJ, Bolton MSM, et al. (2025). Increasing tephra deposition in northeastern North America points to atmospheric circulation changes at the Early Mid Holocene transition. Journal of Geophysical Research: Atmospheres, 130(1), e2024JD042135.\nDavies SM, Albert PG, Bourne AJ, et al. incl. Bolton MSM. (2024). Exploiting the Greenland volcanic ash repository to date caldera-forming eruptions and widespread isochrons during the Holocene. Quaternary Science Reviews, 334, 108707.\nReyes AV, Jensen BJL, Woudstra SH, Bolton MSM, et al. (2023). Detrital glass in a Bering Sea sediment core yields a ca. 160 ka Marine Isotope Stage 6 age for Old Crow tephra. Geology, 51(1), 106-110.\nBolton M, Jensen B, Wallace K, et al. (2020). Machine learning classifiers for attributing tephra to source volcanoes: An evaluation of methods for Alaska tephras. Journal of Quaternary Science, 35(1-2), 81-92.\n\n\n\n\n\nBolton M. (2021). Computational approaches to tephra geochemical correlation and deposit volume estimation. MSc Thesis, University of Alberta. 268 pp.\nBolton M. (2013). Examination of hydric soil and surface water interactivity at Oxford Brook, Miramichi, New Brunswick. Thesis, New Brunswick Community Colleges. 62 pp.\n\n\n\n\n\n\n\nJensen BJL, Monteath A, Davies LJ, Bolton M, et al. (2024). Using Volcanic Ash to Trace Atmospheric Circulation Changes at the Early-Mid Holocene Transition. AGU Fall Meeting 2024, PP32B-06.\nBolton M, Broadman E, Jensen B, et al. (2021). Holocene volcanism trends from south-central Alaska tephra records: exploring linkages to climate. AGU Fall Meeting 2021, V52A-03.\nMonteath A, Jensen B, Davies L, et al. (2021). Temporal patterns in the tephrostratigraphic framework of Eastern North America. GSA Connects 2021, Portland, Oregon.\nBolton M. (2020). Measuring volume: sizing up volcanic eruptions. ATLAS Talk Series, University of Alberta.\nBolton M, Jensen B, Wallace K, et al. (2019). Quantitative geochemical fingerprinting: Machine learning to trace tephra to source. INQUA 2019, Dublin, Ireland. [Poster]\n\n\n\n\n\nProgramming & Analysis\n\nR (advanced), Python, Git, Quarto, Markdown\nMachine learning: Classification, anomaly detection, clustering\nStatistical modeling, data visualization\n\nGeospatial\n\nGIS, spatial analysis, remote sensing\nIsopach mapping, volume estimation\n\nResearch Infrastructure\n\nReproducible workflows, open science practices\nCollaborative tools, version control\n\n\n\n\n\n\nReviewer for peer-reviewed journals\nATLAS Talk Series presenter (2020)\nConference session organization and participation\n\n\n\n\n\n\nGoogle Scholar\nORCID\nResearchGate\nGitHub\n\n\nThis CV is maintained in Quarto for reproducibility. Last updated: March 2026"
+  },
+  {
+    "objectID": "cv.html#research-interests",
+    "href": "cv.html#research-interests",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Tephrochronology — Using volcanic ash deposits as chronological markers\nMachine Learning in Earth Sciences — AI/ML applications for geochemical correlation and classification\nResearch Software Development — Building accessible tools for geoscience workflows\nPalaeoenvironments & Quaternary Science — Reconstructing past environmental conditions\nComputational Methods & Reproducible Research — R, Python, open science practices"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD in Earth and Atmospheric Sciences (in progress)\nUniversity of Alberta, Edmonton, AB, Canada\nExpected completion: 2026\nResearch focus: AI/ML approaches to tephra correlation and research software development\nMSc in Earth and Atmospheric Sciences, 2021\nUniversity of Alberta, Edmonton, AB, Canada\nThesis: Computational approaches to tephra geochemical correlation and deposit volume estimation\nDiploma in Environmental Technology, 2013\nNew Brunswick Community Colleges\nThesis: Examination of hydric soil and surface water interactivity at Oxford Brook, Miramichi, New Brunswick"
+  },
+  {
+    "objectID": "cv.html#current-position",
+    "href": "cv.html#current-position",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "PhD Candidate — Volcanic Ash Research Group (VARG)\nUniversity of Alberta\n2021 – Present\nDeveloping machine learning methods for tephra correlation and building research software tools (VARG-Tools) in the Jensen Lab. Research includes advancing computational approaches to chronology building and creating accessible tools for the geoscience community."
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "12 peer-reviewed articles, 2 theses. Full list available on Publications page or Google Scholar.\n\n\n\nMonteath AJ, Jensen BJL, Davies LJ, Bolton MSM, et al. (2025). Increasing tephra deposition in northeastern North America points to atmospheric circulation changes at the Early Mid Holocene transition. Journal of Geophysical Research: Atmospheres, 130(1), e2024JD042135.\nDavies SM, Albert PG, Bourne AJ, et al. incl. Bolton MSM. (2024). Exploiting the Greenland volcanic ash repository to date caldera-forming eruptions and widespread isochrons during the Holocene. Quaternary Science Reviews, 334, 108707.\nReyes AV, Jensen BJL, Woudstra SH, Bolton MSM, et al. (2023). Detrital glass in a Bering Sea sediment core yields a ca. 160 ka Marine Isotope Stage 6 age for Old Crow tephra. Geology, 51(1), 106-110.\nBolton M, Jensen B, Wallace K, et al. (2020). Machine learning classifiers for attributing tephra to source volcanoes: An evaluation of methods for Alaska tephras. Journal of Quaternary Science, 35(1-2), 81-92.\n\n\n\n\n\nBolton M. (2021). Computational approaches to tephra geochemical correlation and deposit volume estimation. MSc Thesis, University of Alberta. 268 pp.\nBolton M. (2013). Examination of hydric soil and surface water interactivity at Oxford Brook, Miramichi, New Brunswick. Thesis, New Brunswick Community Colleges. 62 pp."
+  },
+  {
+    "objectID": "cv.html#selected-presentations",
+    "href": "cv.html#selected-presentations",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Jensen BJL, Monteath A, Davies LJ, Bolton M, et al. (2024). Using Volcanic Ash to Trace Atmospheric Circulation Changes at the Early-Mid Holocene Transition. AGU Fall Meeting 2024, PP32B-06.\nBolton M, Broadman E, Jensen B, et al. (2021). Holocene volcanism trends from south-central Alaska tephra records: exploring linkages to climate. AGU Fall Meeting 2021, V52A-03.\nMonteath A, Jensen B, Davies L, et al. (2021). Temporal patterns in the tephrostratigraphic framework of Eastern North America. GSA Connects 2021, Portland, Oregon.\nBolton M. (2020). Measuring volume: sizing up volcanic eruptions. ATLAS Talk Series, University of Alberta.\nBolton M, Jensen B, Wallace K, et al. (2019). Quantitative geochemical fingerprinting: Machine learning to trace tephra to source. INQUA 2019, Dublin, Ireland. [Poster]"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Programming & Analysis\n\nR (advanced), Python, Git, Quarto, Markdown\nMachine learning: Classification, anomaly detection, clustering\nStatistical modeling, data visualization\n\nGeospatial\n\nGIS, spatial analysis, remote sensing\nIsopach mapping, volume estimation\n\nResearch Infrastructure\n\nReproducible workflows, open science practices\nCollaborative tools, version control"
+  },
+  {
+    "objectID": "cv.html#service-outreach",
+    "href": "cv.html#service-outreach",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Reviewer for peer-reviewed journals\nATLAS Talk Series presenter (2020)\nConference session organization and participation"
+  },
+  {
+    "objectID": "cv.html#online-profiles",
+    "href": "cv.html#online-profiles",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Google Scholar\nORCID\nResearchGate\nGitHub\n\n\nThis CV is maintained in Quarto for reproducibility. Last updated: March 2026"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: bolton1@ualberta.ca\nPosition: PhD Candidate\nAffiliation: Volcanic Ash Research Group (VARG), University of Alberta\nDepartment: Earth and Atmospheric Sciences\n\n\n\n\n\nGoogle Scholar\nORCID\nResearchGate\nGitHub\n\n\n\n\nI’m actively seeking postdoctoral positions in computational geosciences, tephrochronology, or related fields. I’m particularly interested in positions that combine:\n\nMachine learning and data science applications in Earth sciences\nResearch software development and open science\nInterdisciplinary, collaborative research environments\n\nIf you’re interested in my research, want to discuss potential collaborations, or have questions about the tools I develop, please reach out via email."
+  },
+  {
+    "objectID": "contact.html#contact-information",
+    "href": "contact.html#contact-information",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: bolton1@ualberta.ca\nPosition: PhD Candidate\nAffiliation: Volcanic Ash Research Group (VARG), University of Alberta\nDepartment: Earth and Atmospheric Sciences"
+  },
+  {
+    "objectID": "contact.html#online-profiles",
+    "href": "contact.html#online-profiles",
+    "title": "Contact",
+    "section": "",
+    "text": "Google Scholar\nORCID\nResearchGate\nGitHub"
+  },
+  {
+    "objectID": "contact.html#collaboration-opportunities",
+    "href": "contact.html#collaboration-opportunities",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m actively seeking postdoctoral positions in computational geosciences, tephrochronology, or related fields. I’m particularly interested in positions that combine:\n\nMachine learning and data science applications in Earth sciences\nResearch software development and open science\nInterdisciplinary, collaborative research environments\n\nIf you’re interested in my research, want to discuss potential collaborations, or have questions about the tools I develop, please reach out via email."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Overview of current and future research projects. For detailed descriptions, see Research.\n\n\n\n\n\nMachine learning classifiers and dimensionality reduction (UMAP) for volcanic tephra fingerprinting. Published methodology with ongoing development.\nTools: VARG-Tools (in development)\n\n\n\n\nComprehensive study of White River Ash deposits in Yukon and Alaska. 100+ samples collected (2019) for geochemical and chronological analysis, with focus on the North lobe.\nKey output: Contributed to Mackay et al. (2022) revised eruption age and volume estimates\n\n\n\n\nCombining AI/ML correlation with Bayesian age modeling to build regional tephrochronological frameworks. Paper in preparation.\n\n\n\n\n\n\n\nImproved age estimates for marker beds (e.g., Bridge River tephra) using radiocarbon wiggle-matching and multi-site modeling.\n\n\n\n\nUser-friendly tool for building OxCal P_Sequences across multiple sites with GUI-based management and live visualization.\n\n\n\n\nApplying VARG-Tools to extensive marine core records across the Pacific Rim, beginning with South-Central Alaska.\n\n\n\n\n\n\n\nReconstructed postglacial climate and vegetation history using macrofossil assemblages from four river systems following the 2013 floods.\nPublications: - Bolton & Beaudoin (2017), Canadian Water Resources Journal - Bolton & Beaudoin (2016, 2017), Archaeological Survey of Alberta\n\n\n\n\nGlass geochemical characterization for widespread tephras from 200 years of Mount St. Helens eruptions.\nPublication: Foo, Jensen & Bolton (2020), Journal of Quaternary Science\n\n\n\n\nCalibration study using the 1980 Mount St. Helens deposit to understand how tephra thickness changes over time.\nPublication: Cutler, Streeter, Engwell, Bolton, Jensen & Dugmore (2020), Journal of Volcanology and Geothermal Research\n\n\n\n\nI develop computational tools for research workflows:\n\nLST Dilution Calculator — Laboratory heavy liquid separation\n\nSource code available on GitHub.\n\nInterested in these projects or potential collaboration? Contact me."
+  },
+  {
+    "objectID": "projects.html#current-projects",
+    "href": "projects.html#current-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Machine learning classifiers and dimensionality reduction (UMAP) for volcanic tephra fingerprinting. Published methodology with ongoing development.\nTools: VARG-Tools (in development)\n\n\n\n\nComprehensive study of White River Ash deposits in Yukon and Alaska. 100+ samples collected (2019) for geochemical and chronological analysis, with focus on the North lobe.\nKey output: Contributed to Mackay et al. (2022) revised eruption age and volume estimates\n\n\n\n\nCombining AI/ML correlation with Bayesian age modeling to build regional tephrochronological frameworks. Paper in preparation."
+  },
+  {
+    "objectID": "projects.html#future-directions",
+    "href": "projects.html#future-directions",
+    "title": "Projects",
+    "section": "",
+    "text": "Improved age estimates for marker beds (e.g., Bridge River tephra) using radiocarbon wiggle-matching and multi-site modeling.\n\n\n\n\nUser-friendly tool for building OxCal P_Sequences across multiple sites with GUI-based management and live visualization.\n\n\n\n\nApplying VARG-Tools to extensive marine core records across the Pacific Rim, beginning with South-Central Alaska."
+  },
+  {
+    "objectID": "projects.html#past-projects",
+    "href": "projects.html#past-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Reconstructed postglacial climate and vegetation history using macrofossil assemblages from four river systems following the 2013 floods.\nPublications: - Bolton & Beaudoin (2017), Canadian Water Resources Journal - Bolton & Beaudoin (2016, 2017), Archaeological Survey of Alberta\n\n\n\n\nGlass geochemical characterization for widespread tephras from 200 years of Mount St. Helens eruptions.\nPublication: Foo, Jensen & Bolton (2020), Journal of Quaternary Science\n\n\n\n\nCalibration study using the 1980 Mount St. Helens deposit to understand how tephra thickness changes over time.\nPublication: Cutler, Streeter, Engwell, Bolton, Jensen & Dugmore (2020), Journal of Volcanology and Geothermal Research"
+  },
+  {
+    "objectID": "projects.html#tools-software",
+    "href": "projects.html#tools-software",
+    "title": "Projects",
+    "section": "",
+    "text": "I develop computational tools for research workflows:\n\nLST Dilution Calculator — Laboratory heavy liquid separation\n\nSource code available on GitHub.\n\nInterested in these projects or potential collaboration? Contact me."
+  }
+]

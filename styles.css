@@ -1,0 +1,239 @@
+/* Modern, professional styling for academic site */
+:root {
+  --accent: #2c5282;  /* Deeper blue */
+  --accent-light: #4299e1;
+  --bg-subtle: #f8fafc;
+  --border-color: #e2e8f0;
+  --text-muted: #64748b;
+  --gradient-start: #1a365d;
+  --gradient-end: #2c5282;
+}
+
+/* Allow wider content by default for app pages */
+main {
+  max-width: 1200px;
+}
+
+h1, h2, h3 {
+  scroll-margin-top: 80px;
+}
+
+/* Enhanced navbar */
+.navbar {
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--accent) !important;
+}
+
+/* Hero section for home page */
+.hero-section {
+  background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+  color: white;
+  padding: 3rem 2rem;
+  margin: -1rem -1rem 2rem -1rem;
+  border-radius: 0 0 1rem 1rem;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-content h1 {
+  margin-top: 0;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero-section .subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+.hero-section p {
+  max-width: 700px;
+}
+
+/* Profile photo placeholder/style */
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  object-fit: cover;
+  background-color: #e2e8f0;
+}
+
+/* Cards for content sections */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.content-card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.content-card:hover {
+  border-color: var(--accent-light);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.content-card h3 {
+  margin-top: 0;
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.content-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Feature boxes with icons */
+.feature-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--bg-subtle);
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+/* Subtle section backgrounds */
+.section-highlight {
+  background: var(--bg-subtle);
+  padding: 2rem;
+  border-radius: 0.75rem;
+  margin: 2rem 0;
+}
+
+/* Research project cards */
+.project-card {
+  border-left: 4px solid var(--accent);
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.project-status {
+  display: inline-block;
+  font-size: 0.85rem;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Publication styling */
+.pub-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pub-item:last-child {
+  border-bottom: none;
+}
+
+.pub-year {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+/* Call-to-action button */
+.cta-button {
+  display: inline-block;
+  background: var(--accent);
+  color: white !important;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none !important;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.cta-button:hover {
+  background: var(--accent-light);
+  transform: translateY(-1px);
+}
+
+/* Postdoc seeking banner */
+.postdoc-banner {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border: 1px solid #bae6fd;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.postdoc-banner p {
+  margin-bottom: 1rem;
+  color: #0c4a6e;
+}
+
+/* Footer enhancement */
+footer {
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border-color);
+  margin-top: 3rem;
+}
+
+/* Make Shinylive iframes fill more vertical space */
+.shinylive-container iframe,
+.shinylive-frame,
+.shinylive-embed iframe {
+  width: 100% !important;
+  min-height: 85vh !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 2rem 1rem;
+  }
+  
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+  
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-photo {
+    width: 140px;
+    height: 140px;
+  }
+}
